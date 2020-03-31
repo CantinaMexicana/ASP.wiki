@@ -1,0 +1,4 @@
+Rodo 
+cookies
+opisy procedur
+
